@@ -1,0 +1,1 @@
+export default { content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { forest: '#10251e', leaf: '#1d3b2e', gold: '#c6a15b', cream: '#f6f1e8', ink: '#211f1a' }, fontFamily: { display: ['Georgia','serif'], sans: ['Inter','Arial','sans-serif'] }, boxShadow: { soft: '0 18px 55px rgba(20,30,24,.10)' } } }, plugins: [] }
